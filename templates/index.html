@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Calendar Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans antialiased">
+    <div class="container mx-auto mt-8 mb-8 p-6 bg-white rounded-lg shadow-xl max-w-5xl">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800">Social Media Calendar Generator</h1>
+            <p class="text-gray-600 mt-3 text-lg">Never run out of post ideas again.</p>
+        </header>
+
+        <form id="calendar-form" class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10 p-4 border border-gray-200 rounded-lg bg-gray-50">
+            <div>
+                <label for="niche" class="block text-sm font-medium text-gray-700 mb-2">Business Niche</label>
+                <select id="niche" name="niche" class="w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition-shadow">
+                    <option>Skincare</option>
+                    <option>Real Estate</option>
+                    <option>Coaching</option>
+                    <option>SaaS</option>
+                    <option>Fitness</option>
+                    <option>Restaurant</option>
+                </select>
+            </div>
+            <div>
+                <label for="frequency" class="block text-sm font-medium text-gray-700 mb-2">Posting Frequency</label>
+                <select id="frequency" name="frequency" class="w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition-shadow">
+                    <option>3 times a week</option>
+                    <option>5 times a week</option>
+                    <option>Daily</option>
+                </select>
+            </div>
+            <div>
+                <label for="tone" class="block text-sm font-medium text-gray-700 mb-2">Brand Tone (Optional)</label>
+                <select id="tone" name="tone" class="w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition-shadow">
+                    <option>Friendly</option>
+                    <option>Bold</option>
+                    <option>Informative</option>
+                    <option>Playful</option>
+                    <option>Professional</option>
+                </select>
+            </div>
+            <div class="md:col-span-3 text-center mt-4">
+                <button type="submit" class="bg-indigo-600 text-white font-bold py-3 px-10 rounded-lg hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-colors">
+                    Generate My Calendar
+                </button>
+            </div>
+        </form>
+
+        <div id="loading" class="text-center hidden my-12">
+            <div class="inline-flex items-center">
+                <svg class="animate-spin -ml-1 mr-3 h-8 w-8 text-indigo-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                <p class="text-lg text-gray-700">Generating your calendar... please wait.</p>
+            </div>
+        </div>
+
+        <div id="calendar-output" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5">
+            <!-- Calendar will be generated here -->
+        </div>
+
+        <footer class="text-center mt-12">
+            <button id="export-csv" class="hidden bg-green-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-green-700 transition-colors">Export as CSV</button>
+            <p class="text-gray-500 text-sm mt-6">Powered by Planly</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
