@@ -1,0 +1,65 @@
+"✅ 1. Stakeholders
+Stakeholder	Interest / Goal
+🧑‍💻 New entrepreneurs	Need a catchy business name for their salon, coaching practice, or studio
+🧑‍🎨 Designers / agencies	Want to brainstorm name options for clients during branding projects
+🧑‍💼 Platform marketers	Use tool as a top-of-funnel lead magnet for onboarding new users
+🧑‍🏢 Franchise consultants	Want scalable naming tools for multi-location brand development
+✅ 2. Goals & Objectives
+Goal	Priority
+Generate unique, memorable business name ideas instantly	⭐⭐⭐⭐⭐
+Let users define their business type, tone, and naming style	⭐⭐⭐⭐
+Offer downloadable or bookmarkable lists	⭐⭐⭐
+Encourage users to start their business using your scheduler	⭐⭐⭐
+Capture leads through export / save functionality	⭐⭐
+✅ 3. User Requirements
+ID	Requirement	Type
+UR1	User selects business category (e.g., Hair Salon, Therapist, Coach, Tutor)	Functional
+UR2	User defines tone/style (e.g., Elegant, Trendy, Fun, Minimalist, Local)	Functional
+UR3	User optionally adds a keyword or theme (e.g., “calm,” “growth,” “Zen”)	Functional
+UR4	Output must include 5–10 business name suggestions with optional taglines	Functional
+UR5	Names must feel modern, relevant, and human-generated	Quality
+UR6	Interface must be playful, clean, and mobile-optimized	UX / UI
+UR7	CTA: “Secure this name with a booking site” or “Check domain availability”	Business
+✅ 4. System Requirements
+Functional Requirements
+ID	Requirement
+FR1	Uses OpenAI API (or similar) with prompt templates to generate names
+FR2	Accepts 2–3 inputs and dynamically creates a brand name prompt
+FR3	Shows names in grid or card layout with copy/save buttons
+FR4	Offers ""Generate More"" or ""Filter by Style"" options
+Non-Functional Requirements
+ID	Requirement
+NFR1	Must load results in under 3 seconds
+NFR2	Prompt engineering must avoid repetitive or cliché suggestions
+NFR3	Works client-side or with optional Flask backend
+NFR4	Responsive layout; embeddable in other websites or landing pages
+✅ 5. Example Prompts
+Prompt Template:
+
+Suggest [#] creative business name ideas for a [BUSINESS TYPE] that sounds [TONE]. Try to include a subtle reference to [KEYWORD/THEME], and make the names feel brandable and unique. Optionally suggest taglines or descriptors.
+
+Example Prompts:
+
+    “Give me 10 trendy business name ideas for a personal trainer that focus on growth and empowerment.”
+
+    “Suggest 5 elegant and local-sounding names for a hair salon. Include short tagline options.”
+
+    “I need playful business names for a pet grooming service. Include ideas that are fun and memorable.”
+
+✅ 6. UI Overview (Wireframe Logic)
+Section	Element	Notes
+Header	Title + tagline	“Naming your business just got easier.”
+Inputs	Business type selector	Salon, Clinic, Coaching, Fitness, Spa, Tutoring, etc.
+	Tone/style selector	Elegant, Modern, Trendy, Local, Fun, Luxury, etc.
+	Keyword/theme input (optional)	“Calm,” “Zen,” “Grow,” “Speed,” etc.
+Button	“Generate Names”	Sends request to AI
+Output	Grid or card layout of names	Includes name, optional tagline, copy button
+CTA	“Claim this with a booking page” / “Check domain availability”	CTA for upsell / integration
+✅ 7. Tech Stack
+Layer	Technology
+Backend API	Python + Flask (optional, or use JS-only client-side model)
+AI Integration	OpenAI API via openai lib or fetch requests
+Frontend	HTML + Tailwind CSS / Bootstrap + Vanilla JS
+Hosting	Vercel / Replit / Render / Railway
+Optional Add-on	Clipboard.js for copy; domain check iframe; CSV export
+Embed via	<iframe src=""https://yourdomain.com/business-name-generator"">"
